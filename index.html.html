@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lohany Melo | Estratégia de Conteúdo para Saúde e Bem-Estar</title>
+<meta name="description" content="Transforme seu Instagram em um canal que atrai pacientes. Estratégia de conteúdo para profissionais da saúde e bem-estar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #D4748C;
+    --rose-light: #E8A0B0;
+    --rose-pale: #F5DDE4;
+    --rose-blush: #FBF0F2;
+    --rose-deep: #B85A72;
+    --white: #FFFFFF;
+    --offwhite: #FAF8F6;
+    --cream: #F4F0EC;
+    --gray-light: #E8E4E0;
+    --gray-mid: #BDB8B2;
+    --gray: #7A746E;
+    --charcoal: #2C2824;
+    --black: #1A1614;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--charcoal);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── TYPOGRAPHY ── */
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    line-height: 1.15;
+  }
+
+  /* ── UTILITIES ── */
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.75s cubic-bezier(0.22,1,0.36,1), transform 0.75s cubic-bezier(0.22,1,0.36,1);
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── BUTTONS ── */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--rose);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding: 1rem 2.2rem;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(212,116,140,0.35);
+  }
+  .btn-primary:hover {
+    background: var(--rose-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(212,116,140,0.45);
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: transparent;
+    color: var(--rose);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding: 0.9rem 2rem;
+    border: 1.5px solid var(--rose);
+    border-radius: 100px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  .btn-outline:hover {
+    background: var(--rose);
+    color: var(--white);
+    transform: translateY(-2px);
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.2rem 0;
+    transition: background 0.4s ease, box-shadow 0.4s ease;
+  }
+  nav.scrolled {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 1px 0 var(--gray-light);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--charcoal);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .nav-logo span { color: var(--rose); }
+  .nav-cta { font-size: 0.85rem; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--offwhite);
+    padding: 8rem 0 5rem;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 55%;
+    height: 110%;
+    background: radial-gradient(ellipse at 70% 40%, var(--rose-pale) 0%, transparent 68%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40%;
+    height: 50%;
+    background: radial-gradient(ellipse at 30% 80%, rgba(212,116,140,0.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4.2rem);
+    color: var(--black);
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose);
+  }
+  .hero-sub {
+    font-size: 1.05rem;
+    color: var(--gray);
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+    font-weight: 300;
+  }
+  .hero-visual {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-card {
+    background: var(--white);
+    border-radius: 28px;
+    padding: 2.5rem;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.08), 0 4px 16px rgba(212,116,140,0.1);
+    width: 320px;
+    position: relative;
+  }
+  .hero-card-accent {
+    position: absolute;
+    top: -12px; right: -12px;
+    width: 80px; height: 80px;
+    background: var(--rose-pale);
+    border-radius: 50%;
+    z-index: -1;
+  }
+  .hero-stat {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+  .hero-stat:last-child { border-bottom: none; padding-bottom: 0; }
+  .hero-stat:first-child { padding-top: 0; }
+  .hero-stat-icon {
+    width: 40px; height: 40px;
+    background: var(--rose-blush);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--black);
+    line-height: 1;
+    margin-bottom: 0.2rem;
+  }
+  .hero-stat-label {
+    font-size: 0.8rem;
+    color: var(--gray);
+    font-weight: 300;
+  }
+
+  /* ── SECTION BASE ── */
+  section {
+    padding: 7rem 0;
+  }
+  section:nth-child(even) { background: var(--offwhite); }
+
+  .section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 4rem;
+  }
+  .section-header h2 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--black);
+    margin-bottom: 1rem;
+    font-weight: 400;
+  }
+  .section-header p {
+    font-size: 1rem;
+    color: var(--gray);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+
+  /* ── POSICIONAMENTO ── */
+  .positioning {
+    background: var(--white);
+    position: relative;
+  }
+  .positioning-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .positioning-text h2 {
+    font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+    color: var(--black);
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+  .positioning-text h2 em { font-style: italic; color: var(--rose); }
+  .positioning-body p {
+    font-size: 1rem;
+    color: var(--gray);
+    line-height: 1.85;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  .positioning-body p strong { color: var(--charcoal); font-weight: 500; }
+  .positioning-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .pos-card {
+    background: var(--offwhite);
+    border-radius: 20px;
+    padding: 1.5rem 1.8rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    border: 1px solid var(--gray-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .pos-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 32px rgba(212,116,140,0.1);
+  }
+  .pos-card-dot {
+    width: 10px; height: 10px;
+    background: var(--rose);
+    border-radius: 50%;
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+  .pos-card-text {
+    font-size: 0.95rem;
+    color: var(--charcoal);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+  .pos-card-text strong { font-weight: 500; color: var(--black); }
+
+  /* ── SERVIÇOS SLIDER ── */
+  .services { background: var(--offwhite); }
+  .services-slider-wrap {
+    position: relative;
+    overflow: hidden;
+  }
+  .services-track {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  }
+  .service-card {
+    min-width: 100%;
+    background: var(--white);
+    border-radius: 28px;
+    padding: 3.5rem 4rem;
+    box-shadow: 0 8px 48px rgba(0,0,0,0.06);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+    border: 1px solid var(--gray-light);
+  }
+  .service-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    color: var(--rose-pale);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+  .service-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  .service-intro {
+    font-size: 0.95rem;
+    color: var(--gray);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+  }
+  .service-ideal {
+    background: var(--rose-blush);
+    border-left: 3px solid var(--rose);
+    border-radius: 0 12px 12px 0;
+    padding: 1rem 1.2rem;
+    font-size: 0.88rem;
+    color: var(--rose-deep);
+    line-height: 1.6;
+    font-weight: 400;
+  }
+  .service-includes h4 {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 1.2rem;
+  }
+  .service-includes ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .service-includes li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.92rem;
+    color: var(--charcoal);
+    font-weight: 300;
+    line-height: 1.5;
+  }
+  .service-includes li::before {
+    content: '';
+    width: 18px; height: 18px;
+    background: var(--rose-blush);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-5' stroke='%23D4748C' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 10px;
+  }
+
+  /* Slider Controls */
+  .slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-top: 2.5rem;
+  }
+  .slider-btn {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid var(--rose);
+    background: transparent;
+    color: var(--rose);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+  }
+  .slider-btn:hover {
+    background: var(--rose);
+    color: var(--white);
+  }
+  .slider-btn svg { width: 18px; height: 18px; }
+  .slider-dots {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .slider-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--gray-mid);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    padding: 0;
+  }
+  .slider-dot.active {
+    background: var(--rose);
+    width: 24px;
+    border-radius: 4px;
+  }
+
+  /* ── PROVA REAL ── */
+  .proof { background: var(--white); }
+  .proof-track-wrap { overflow: hidden; }
+  .proof-track {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  }
+  .proof-card {
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+  .proof-content {}
+  .proof-case-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 1rem;
+  }
+  .proof-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 0.3rem;
+  }
+  .proof-role {
+    font-size: 0.88rem;
+    color: var(--gray);
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+  .proof-story {
+    font-size: 0.95rem;
+    color: var(--gray);
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 2rem;
+  }
+  .proof-results h4 {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    margin-bottom: 1rem;
+  }
+  .proof-results ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+  .proof-results li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+    color: var(--charcoal);
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  .proof-results li::before {
+    content: '↗';
+    color: var(--rose);
+    font-size: 0.85rem;
+    margin-top: 1px;
+    flex-shrink: 0;
+  }
+  .proof-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+  .proof-img-placeholder {
+    background: var(--cream);
+    border-radius: 16px;
+    aspect-ratio: 4/3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1.5px dashed var(--rose-light);
+    color: var(--gray-mid);
+    font-size: 0.78rem;
+    text-align: center;
+    padding: 1rem;
+    transition: border-color 0.3s ease, background 0.3s ease;
+  }
+  .proof-img-placeholder:hover {
+    border-color: var(--rose);
+    background: var(--rose-blush);
+  }
+  .proof-img-placeholder .img-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+  }
+
+  /* ── COMO FUNCIONA — ACCORDION ── */
+  .process { background: var(--offwhite); }
+  .process-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .accordion-item {
+    border-bottom: 1px solid var(--gray-light);
+    overflow: hidden;
+  }
+  .accordion-item:first-child { border-top: 1px solid var(--gray-light); }
+  .accordion-trigger {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 1.6rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+  }
+  .accordion-trigger:hover .acc-title { color: var(--rose); }
+  .acc-step-num {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--rose-blush);
+    color: var(--rose-deep);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background 0.3s ease;
+  }
+  .accordion-item.open .acc-step-num {
+    background: var(--rose);
+    color: var(--white);
+  }
+  .acc-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--charcoal);
+    flex: 1;
+    transition: color 0.2s ease;
+  }
+  .acc-icon {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 1.5px solid var(--gray-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+  }
+  .accordion-item.open .acc-icon {
+    border-color: var(--rose);
+    color: var(--rose);
+    transform: rotate(45deg);
+  }
+  .acc-icon svg { width: 14px; height: 14px; }
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.45s cubic-bezier(0.4,0,0.2,1);
+  }
+  .accordion-content-inner {
+    padding: 0 0 1.8rem 3.2rem;
+    font-size: 0.95rem;
+    color: var(--gray);
+    line-height: 1.8;
+    font-weight: 300;
+  }
+
+  /* ── SOBRE MIM ── */
+  .about { background: var(--white); }
+  .about-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-photo-wrap {
+    position: relative;
+    max-width: 260px;
+  }
+  .about-photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: var(--cream);
+    border-radius: 28px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    color: var(--gray-mid);
+    text-align: center;
+    padding: 2rem;
+    border: 1.5px dashed var(--rose-light);
+    position: relative;
+  }
+  .about-photo-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .about-photo-inner .photo-icon { font-size: 2.5rem; }
+  .about-accent-card {
+    position: absolute;
+    bottom: -24px; right: -24px;
+    background: var(--rose);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 1.5rem 1.8rem;
+    box-shadow: 0 8px 32px rgba(212,116,140,0.35);
+  }
+  .about-accent-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 0.2rem;
+  }
+  .about-accent-label {
+    font-size: 0.78rem;
+    font-weight: 300;
+    opacity: 0.85;
+    line-height: 1.4;
+  }
+  .about-content {}
+  .about-content h2 {
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    color: var(--black);
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+  }
+  .about-content h2 em { font-style: italic; color: var(--rose); }
+  .about-content p {
+    font-size: 0.95rem;
+    color: var(--gray);
+    line-height: 1.85;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2.5rem;
+  }
+  .about-stat {
+    background: var(--offwhite);
+    border-radius: 16px;
+    padding: 1.4rem 1.5rem;
+    border: 1px solid var(--gray-light);
+  }
+  .about-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: var(--rose);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .about-stat-label {
+    font-size: 0.8rem;
+    color: var(--gray);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  /* ── IDENTIFICAÇÃO FINAL ── */
+  .identification {
+    background: var(--offwhite);
+    text-align: center;
+  }
+  .identification-inner {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .identification h2 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--black);
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+  .identification h2 em { font-style: italic; color: var(--rose); }
+  .identification p {
+    font-size: 1rem;
+    color: var(--gray);
+    line-height: 1.85;
+    font-weight: 300;
+  }
+  .identification p + p { margin-top: 0.75rem; }
+  .identification-divider {
+    width: 48px;
+    height: 1px;
+    background: var(--rose-light);
+    margin: 2rem auto;
+  }
+
+  /* ── CTA FINAL ── */
+  .cta-final {
+    background: linear-gradient(135deg, var(--charcoal) 0%, var(--black) 100%);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 8rem 0;
+  }
+  .cta-final::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(ellipse, rgba(212,116,140,0.18) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .cta-final-inner { position: relative; z-index: 2; }
+  .cta-final h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    color: var(--white);
+    margin-bottom: 1.2rem;
+    font-weight: 400;
+  }
+  .cta-final h2 em { font-style: italic; color: var(--rose-light); }
+  .cta-final p {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.6);
+    font-weight: 300;
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+  }
+  .btn-cta-final {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    background: var(--rose);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding: 1.2rem 2.8rem;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 40px rgba(212,116,140,0.4);
+  }
+  .btn-cta-final:hover {
+    background: var(--rose-light);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 56px rgba(212,116,140,0.5);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    padding: 2rem 0;
+    text-align: center;
+  }
+  footer p {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.25);
+    font-weight: 300;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-grid,
+    .positioning-inner,
+    .about-inner { grid-template-columns: 1fr; gap: 3rem; }
+    .hero-visual { display: none; }
+    .proof-card { grid-template-columns: 1fr; }
+    .proof-gallery { grid-template-columns: 1fr 1fr; }
+    .service-card { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem; }
+    .about-accent-card { bottom: -16px; right: 16px; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    section { padding: 5rem 0; }
+    .hero { padding: 7rem 0 4rem; }
+    .service-card { padding: 2rem 1.5rem; }
+    .proof-results ul { grid-template-columns: 1fr; }
+    .proof-gallery { grid-template-columns: 1fr 1fr; }
+    .about-stats { grid-template-columns: 1fr; }
+    .about-accent-card { position: static; margin-top: 1rem; display: inline-block; }
+    .about-photo-wrap { display: flex; flex-direction: column; align-items: center; }
+    .cta-final { padding: 5rem 0; }
+    .accordion-content-inner { padding-left: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Lohany <span>Melo</span></a>
+      <a href="#cta" class="btn-primary nav-cta">Quero crescer com estratégia</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1>Transforme seu Instagram em um canal que <em>atrai pacientes.</em></h1>
+        <p class="hero-sub">Estratégia de conteúdo para profissionais da saúde e bem-estar que querem parar de depender só de indicação e crescer com mais direção.</p>
+        <a href="#cta" class="btn-primary">
+          <span>Quero crescer com estratégia</span>
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" width="16"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-accent"></div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">📈</div>
+            <div>
+              <div class="hero-stat-num">+140%</div>
+              <div class="hero-stat-label">crescimento médio de seguidores</div>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">👩‍⚕️</div>
+            <div>
+              <div class="hero-stat-num">+30</div>
+              <div class="hero-stat-label">profissionais de saúde atendidos</div>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">🌸</div>
+            <div>
+              <div class="hero-stat-num">4+</div>
+              <div class="hero-stat-label">anos de experiência em marketing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POSICIONAMENTO -->
+<section class="positioning reveal" id="posicionamento">
+  <div class="container">
+    <div class="positioning-inner">
+      <div class="positioning-text reveal reveal-delay-1">
+        <h2>Eu sou a <em>ponte</em> entre você e o seu paciente.</h2>
+      </div>
+      <div class="positioning-body reveal reveal-delay-2">
+        <div class="positioning-visual">
+          <div class="pos-card">
+            <div class="pos-card-dot"></div>
+          <div class="pos-card-text">Meu trabalho é fazer com que o seu conteúdo se conecte com quem realmente precisa dele.</div>
+          </div>
+          <div class="pos-card">
+            <div class="pos-card-dot"></div>
+            <div class="pos-card-text"><strong>Nada aqui é feito por acaso.</strong> Existe um entendimento por trás de cada conteúdo do que o seu público sente, busca e precisa ouvir até tomar uma decisão.</div>
+          </div>
+          <div class="pos-card">
+            <div class="pos-card-dot"></div>
+            <div class="pos-card-text">É isso que transforma o Instagram em algo que não só informa, mas <strong>aproxima, gera confiança e atrai pacientes.</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>O que posso fazer por você</h2>
+    </div>
+    <div class="services-slider-wrap reveal reveal-delay-1">
+      <div class="services-track" id="servicesTrack">
+
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div>
+            <div class="service-number">01</div>
+            <div class="service-title">Consultoria Estratégica</div>
+            <p class="service-intro">Para quem quer começar a usar o Instagram com estratégia, mas ainda não tem clareza do que fazer.</p>
+            <div class="service-ideal">
+              👉 Ideal para quem quer começar, organizar o perfil ou prefere colocar a mão na massa com mais segurança.
+            </div>
+          </div>
+          <div class="service-includes">
+            <h4>O que está incluído</h4>
+            <ul>
+              <li>Análise completa do perfil</li>
+              <li>Direcionamento estratégico personalizado</li>
+              <li>Definição de posicionamento</li>
+              <li>Criação da sua linha editorial</li>
+              <li>Orientação prática sobre o que postar e como se comunicar</li>
+              <li>Direcionamento para gravação de conteúdos</li>
+              <li>Apoio na criação dos seus próprios designs</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div>
+            <div class="service-number">02</div>
+            <div class="service-title">Social Media Estratégico</div>
+            <p class="service-intro">Para quem quer estruturar o perfil e ter um direcionamento claro do que comunicar.</p>
+            <div class="service-ideal">
+              👉 Aqui, o foco é tirar o seu Instagram do improviso e trazer consistência.
+            </div>
+          </div>
+          <div class="service-includes">
+            <h4>O que está incluído</h4>
+            <ul>
+              <li>Criação da estratégia completa do perfil</li>
+              <li>Definição de direcionamento e comunicação</li>
+              <li>Elaboração da linha editorial</li>
+              <li>Planejamento de conteúdos</li>
+              <li>Envio de roteiros</li>
+              <li>Criação dos conteúdos (design + edição)</li>
+              <li>Calendário editorial completo</li>
+              <li>Programação e execução das postagens</li>
+              <li>Criação de campanhas</li>
+              <li>Relatório de métricas e resultados</li>
+              <li>Reunião mensal de acompanhamento</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div>
+            <div class="service-number">03</div>
+            <div class="service-title">Social Media + Produção</div>
+            <p class="service-intro">Para quem quer a estratégia pronta e também os conteúdos gravados com direção.</p>
+            <div class="service-ideal">
+              👉 Ideal para quem quer consistência sem precisar se preocupar com gravação.
+            </div>
+          </div>
+          <div class="service-includes">
+            <h4>O que está incluído</h4>
+            <ul>
+              <li>Tudo do Social Media Estratégico, mais:</li>
+              <li>1 diária mensal de captação</li>
+              <li>Gravação de todos os conteúdos (pré combinados) do mês em um único dia</li>
+              <li>Direcionamento durante a gravação</li>
+              <li>Edição dos materiais</li>
+              <li>Entrega dos arquivos em uma pasta no drive</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card">
+          <div>
+            <div class="service-number">04</div>
+            <div class="service-title">Produção de Conteúdo</div>
+            <p class="service-intro">Para quem já tem estratégia, mas precisa de execução.</p>
+            <div class="service-ideal">
+              👉 Indicado para quem quer conteúdo pronto, mas já sabe o que quer comunicar.
+            </div>
+          </div>
+          <div class="service-includes">
+            <h4>O que está incluído</h4>
+            <ul>
+              <li>Captação dos conteúdos</li>
+              <li>Apoio na elaboração de roteiros</li>
+              <li>Direcionamento durante a gravação</li>
+              <li>Entrega dos materiais organizados no drive</li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /track -->
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="servicesPrev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="slider-dots" id="servicesDots"></div>
+        <button class="slider-btn" id="servicesNext" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA REAL -->
+<section class="proof" id="prova">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Alguns dos resultados que já construí com meus clientes</h2>
+    </div>
+    <div class="proof-track-wrap reveal reveal-delay-1">
+      <div class="proof-track" id="proofTrack">
+
+        <!-- Case 1 -->
+        <div class="proof-card">
+          <div class="proof-content">
+            <span class="proof-case-label">Caso 1</span>
+            <h3 class="proof-name">Lívian Flores</h3>
+            <p class="proof-role">Fonoaudióloga</p>
+            <p class="proof-story">A Lívian queria atrair mais pacientes e se posicionar de forma mais profissional no Instagram. Quando começamos, seu perfil tinha pouco mais de 300 seguidores e ainda não transmitia toda a autoridade e o cuidado que ela já entregava no consultório.<br><br>Com uma estratégia de conteúdo focada em conexão, autoridade e conversão, o perfil cresceu, os conteúdos passaram a gerar mais alcance e engajamento, e hoje a Lívian tem um Instagram muito mais estruturado, que contribui diretamente para uma agenda cada vez mais preenchida ao longo da semana.</p>
+            <div class="proof-results">
+              <h4>Resultados alcançados</h4>
+              <ul>
+                <li>Crescimento de 323 para mais de 1.000 seguidores</li>
+                <li>Conteúdos com milhares de visualizações</li>
+                <li>Perfil mais profissional e estratégico</li>
+                <li>Maior geração de confiança e procura por atendimento</li>
+              </ul>
+            </div>
+          </div>
+          <div class="proof-gallery">
+            <div class="proof-img-placeholder">
+              <div class="img-icon">📱</div>
+              <span>Print do perfil — antes e depois</span>
+            </div>
+            <div class="proof-img-placeholder">
+              <div class="img-icon">📊</div>
+              <span>Métricas de alcance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div class="proof-card">
+          <div class="proof-content">
+            <span class="proof-case-label">Caso 2</span>
+            <h3 class="proof-name">Dra. Piera</h3>
+            <p class="proof-role">Dermatologista</p>
+            <p class="proof-story">A Dra. Piera já tinha clareza sobre o posicionamento que queria construir, mas não queria se preocupar com gravação, direção e edição dos conteúdos.<br><br>Assumi toda a produção de conteúdo para que ela pudesse focar exclusivamente no atendimento às pacientes. Hoje, ela conta com vídeos mais profissionais, alinhados ao seu posicionamento premium e pensados estrategicamente para fortalecer sua autoridade e atrair pacientes para o consultório.</p>
+            <div class="proof-results">
+              <h4>Resultados alcançados</h4>
+              <ul>
+                <li>Conteúdos com estética mais sofisticada</li>
+                <li>Comunicação mais alinhada ao posicionamento premium</li>
+                <li>Maior percepção de autoridade</li>
+                <li>Mais confiança por parte das pacientes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="proof-gallery">
+            <div class="proof-img-placeholder">
+              <div class="img-icon">🎥</div>
+              <span>Produção de conteúdo</span>
+            </div>
+            <div class="proof-img-placeholder">
+              <div class="img-icon">💎</div>
+              <span>Estética premium</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 3 -->
+        <div class="proof-card">
+          <div class="proof-content">
+            <span class="proof-case-label">Caso 3</span>
+            <h3 class="proof-name">Benac Kids</h3>
+            <p class="proof-role">Clínica Multidisciplinar Infantil</p>
+            <p class="proof-story">A Benac Kids buscava fortalecer sua presença digital, aumentar a visibilidade da clínica e atrair mais famílias. Quando iniciamos o trabalho, o perfil tinha cerca de 5 mil seguidores.<br><br>Com uma estratégia baseada em conteúdo humanizado, depoimentos reais, autoridade e SEO, o perfil ultrapassou 12 mil seguidores, com um crescimento superior a 100%. Esse fortalecimento digital acompanhou o crescimento da clínica, que hoje opera com alta demanda e está em expansão para uma nova unidade.</p>
+            <div class="proof-results">
+              <h4>Resultados alcançados</h4>
+              <ul>
+                <li>Crescimento de 5 mil para mais de 12 mil seguidores</li>
+                <li>Aumento expressivo na visibilidade</li>
+                <li>Agenda cheia</li>
+                <li>Expansão para uma nova unidade</li>
+              </ul>
+            </div>
+          </div>
+          <div class="proof-gallery">
+            <div class="proof-img-placeholder">
+              <div class="img-icon">👶</div>
+              <span>Conteúdo humanizado</span>
+            </div>
+            <div class="proof-img-placeholder">
+              <div class="img-icon">📈</div>
+              <span>Crescimento +100%</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /track -->
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="proofPrev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="slider-dots" id="proofDots"></div>
+        <button class="slider-btn" id="proofNext" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="process" id="processo">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Como funciona o processo</h2>
+      <p>Você não precisa se preocupar com a execução: eu organizo, crio e faço toda a gestão do conteúdo para você.</p>
+    </div>
+    <div class="process-inner reveal reveal-delay-1">
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="1">
+          <div class="acc-step-num">1</div>
+          <div class="acc-title">Alinhamento inicial</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-1">
+          <div class="accordion-content-inner">
+            Começamos com uma conversa para entender o seu momento, seus objetivos e alinhar expectativas.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="2">
+          <div class="acc-step-num">2</div>
+          <div class="acc-title">Briefing</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-2">
+          <div class="accordion-content-inner">
+            Você preenche um formulário estratégico que me ajuda a entender sua marca, seu público e como você se posiciona hoje.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="3">
+          <div class="acc-step-num">3</div>
+          <div class="acc-title">Planejamento</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-3">
+          <div class="accordion-content-inner">
+            Com base nisso, eu estruturo a estratégia, organizo as ideias e desenvolvo o seu calendário editorial.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="4">
+          <div class="acc-step-num">4</div>
+          <div class="acc-title">Produção e aprovação</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-4">
+          <div class="accordion-content-inner">
+            Os conteúdos são criados e enviados para sua aprovação antes de qualquer publicação.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="5">
+          <div class="acc-step-num">5</div>
+          <div class="acc-title">Publicação e acompanhamento</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-5">
+          <div class="accordion-content-inner">
+            Os conteúdos são publicados de forma estratégica e acompanhamos o desempenho ao longo do processo.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc="6">
+          <div class="acc-step-num">6</div>
+          <div class="acc-title">Análise de métricas e próximos passos</div>
+          <div class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </button>
+        <div class="accordion-content" id="acc-6">
+          <div class="accordion-content-inner">
+            Realizamos uma reunião mensal de análise de métricas e resultados, junto com o brainstorming estratégico para o próximo mês.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MIM -->
+<section class="about" id="sobre">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo">
+          <div class="about-photo-inner">
+            <div class="photo-icon">🌸</div>
+            <span>Foto da Lohany</span>
+          </div>
+        </div>
+        <div class="about-accent-card">
+          <div class="about-accent-num">+30</div>
+          <div class="about-accent-label">profissionais<br>atendidos</div>
+        </div>
+      </div>
+      <div class="about-content reveal reveal-delay-2">
+        <h2>Quem está por <em>trás da estratégia</em></h2>
+        <p>Meu nome é Lohany Melo, sou graduada em Marketing há mais de 4 anos e, desde então, venho ajudando profissionais a atraírem mais pacientes, aumentarem suas vendas e crescerem com mais estratégia.</p>
+        <p>Sou especialista em conteúdo para redes sociais e, ao longo desse tempo, já ajudei mais de 30 profissionais a alcançarem seus objetivos no digital, construindo posicionamento, fortalecendo sua presença e se tornando referência em suas áreas.</p>
+        <p>Hoje, meu foco é usar o Instagram como um canal estratégico para conectar profissionais aos pacientes certos.</p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat-num">4+</div>
+            <div class="about-stat-label">anos de experiência em Marketing</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">30+</div>
+            <div class="about-stat-label">profissionais de saúde atendidos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IDENTIFICAÇÃO FINAL -->
+<section class="identification" id="identificacao">
+  <div class="container">
+    <div class="identification-inner reveal">
+      <h2>Eu entendo o quanto pode ser <em>desafiador…</em></h2>
+      <div class="identification-divider"></div>
+      <p>além de dar conta dos atendimentos e da correria do dia a dia, ainda ter que parar pra pensar no que postar e em como atrair pacientes.</p>
+      <p>Mas você não precisa carregar isso sozinho.</p>
+      <p>Há mais de 4 anos eu ajudo profissionais a organizarem essa parte e posso fazer isso com você também.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="cta">
+  <div class="container">
+    <div class="cta-final-inner reveal">
+      <h2>Clique no link abaixo e<br>vamos agendar <em>uma conversa!</em></h2>
+      <p>Dê o primeiro passo para transformar o seu Instagram em um canal que realmente atrai pacientes.</p>
+      <a href="#" class="btn-cta-final">
+        <span>Quero crescer com estratégia</span>
+        <svg viewBox="0 0 20 20" fill="none" width="16"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Lohany Melo · Estratégia de Conteúdo para Saúde e Bem-Estar</p>
+  </div>
+</footer>
+
+<script>
+// ── NAV SCROLL
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ── REVEAL ON SCROLL
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+
+// ── SLIDER FACTORY
+function initSlider({ trackId, prevId, nextId, dotsId }) {
+  const track = document.getElementById(trackId);
+  const cards = track.children;
+  const total = cards.length;
+  let current = 0;
+  const dotsWrap = document.getElementById(dotsId);
+
+  // Build dots
+  for (let i = 0; i < total; i++) {
+    const dot = document.createElement('button');
+    dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Ir para slide ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsWrap.appendChild(dot);
+  }
+
+  function goTo(n) {
+    current = (n + total) % total;
+    track.style.transform = `translateX(-${current * 100}%)`;
+    dotsWrap.querySelectorAll('.slider-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+    });
+  }
+
+  document.getElementById(prevId).addEventListener('click', () => goTo(current - 1));
+  document.getElementById(nextId).addEventListener('click', () => goTo(current + 1));
+
+  // Touch / swipe
+  let startX = 0;
+  track.parentElement.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  track.parentElement.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
+  });
+}
+
+initSlider({ trackId: 'servicesTrack', prevId: 'servicesPrev', nextId: 'servicesNext', dotsId: 'servicesDots' });
+initSlider({ trackId: 'proofTrack', prevId: 'proofPrev', nextId: 'proofNext', dotsId: 'proofDots' });
+
+// ── ACCORDION
+document.querySelectorAll('.accordion-trigger').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.accordion-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.accordion-content').style.maxHeight = '0';
+    });
+    // Open if was closed
+    if (!isOpen) {
+      item.classList.add('open');
+      const content = item.querySelector('.accordion-content');
+      content.style.maxHeight = content.scrollHeight + 'px';
+    }
+  });
+});
+</script>
+</body>
+</html>
